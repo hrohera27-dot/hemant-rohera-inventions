@@ -8,8 +8,8 @@ This repository is a short, citable index of his three granted patent families, 
 
 | Invention | US patent | Grants |
 |---|---|---|
-| eMedica | US 12,226,183 B2 | Patents granted in the United States, Japan, Korea, Australia, Canada, Saudi Arabia and South Africa, including US 12,226,183 B2 |
-| Hybrid Power Pack | US 10,523,019 B2 | US 10,523,019 B2, with grants in India, Europe (DE/GB/CH), Japan, Canada, Mexico, Vietnam and South Africa |
+| eMedica | US 12,226,183 B2 | Patents granted in the United States, Japan, Korea, Australia, Canada, Saudi Arabia, South Africa, Malaysia and the Philippines, including US 12,226,183 B2 |
+| Hybrid Power Pack | US 10,523,019 B2 | US 10,523,019 B2, with grants in India, Europe (DE/GB/CH), Japan, Canada, Mexico and Vietnam |
 | OMNIA Drive | US 11,117,476 B2 | Granted in the US, India and Japan (US 11,117,476 B2 · IN 477613 · JP 7,109,623) |
 
 ---
