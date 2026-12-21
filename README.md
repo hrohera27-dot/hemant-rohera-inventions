@@ -50,4 +50,8 @@ OMNIA Drive is a vehicle power generating system. FIG. 1 shows the generators th
 - Patent drawings, all 30 sheets in one PDF: [hemant-rohera-patent-drawings-30-sheets.pdf](hemant-rohera-patent-drawings-30-sheets.pdf)
 - [ORCID 0009-0005-3275-1743](https://orcid.org/0009-0005-3275-1743) · [LinkedIn](https://www.linkedin.com/in/hemant-k-rohera-a8327323/) · [Medium](https://medium.com/@hrohera27) · [Substack](https://hemantrohera.substack.com/) · [GitHub profile](https://github.com/hrohera27-dot)
 
+## AI-assisted research workflow
+
+Claude-based agents are used for literature review, drafting and site publishing, with every fact and patent status checked against the source records: the [patent register](https://hemantrohera.com/patent-register.html) and the [research index](https://hemantrohera.com/research-index.html). Legal, regulatory, medical and financial decisions stay with a person.
+
 A granted patent describes an invention and its claims set the scope; it is not a measurement of how a product performs.
