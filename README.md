@@ -47,6 +47,7 @@ OMNIA Drive is a vehicle power generating system. FIG. 1 shows the generators th
 
 - [Who is Hemant Karamchand Rohera?](https://hemantrohera.com/who-is-hemant-karamchand-rohera.html)
 - [Patent register](https://hemantrohera.com/patent-register.html) · [All 30 patent drawing sheets](https://hemantrohera.com/hemant-rohera-patent-drawings.html)
+- One page per invention, with videos, articles, papers and patents together: [eMedica](https://hemantrohera.com/emedica.html) · [Hybrid Power Pack](https://hemantrohera.com/hybrid-power-pack.html) · [OMNIA Drive](https://hemantrohera.com/omnia-drive.html) · [official patent documents (US 12,226,183 B2, Japan 7611901)](https://hemantrohera.com/emedica.html#patents)
 - Patent drawings, all 30 sheets in one PDF: [hemant-rohera-patent-drawings-30-sheets.pdf](hemant-rohera-patent-drawings-30-sheets.pdf)
 - [ORCID 0009-0005-3275-1743](https://orcid.org/0009-0005-3275-1743) · [LinkedIn](https://www.linkedin.com/in/hemant-k-rohera-a8327323/) · [Medium](https://medium.com/@hrohera27) · [Substack](https://hemantrohera.substack.com/) · [GitHub profile](https://github.com/hrohera27-dot)
 
